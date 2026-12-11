@@ -15,7 +15,11 @@ Built for the Superteam Earn track **"Long Tail: Analytics, Data & Media with Co
 
 ## Screenshots
 
-> Screenshots will be added once the live demo is up. (TODO: add 2–4 screenshots of the dashboard here.)
+![Sector overview](docs/screenshots/sectors-overview.png)
+
+![Sector share excluding SOL](docs/screenshots/ex-sol-section.png)
+
+![Pools panels](docs/screenshots/pools-panels.png)
 
 ## Quick start
 
