@@ -7,26 +7,32 @@
 //                                          # enables the on-chain trending pools
 //                                          # endpoint if your plan allows it)
 //   COINGECKO_PRO_API_KEY=xxx node scripts/fetch-data.mjs
-//                                          # Pro / Analyst key
+//                                          # Pro / Analyst key — uses the Pro
+//                                          # host (pro-api.coingecko.com) and
+//                                          # unlocks the on-chain endpoints
+//                                          # (trending pools + pools megafilter)
 //
-// No key is ever written to disk or committed. The script works with or
-// without a key; without one, trending pools are skipped (the endpoint
-// requires an API key) and everything else still works.
+// API keys are read from environment variables ONLY. Never put a key in a
+// file, in the repo, or in a log. The script works with or without a key;
+// without one, the on-chain pool sections are skipped (those endpoints
+// require an API key) and everything else still works.
 //
 // Rate limits: the free Demo API allows roughly 5-15 calls/minute, so this
-// script sleeps between calls and retries 429s with backoff. A full run
-// takes ~3-4 minutes.
+// script sleeps 6s between calls and retries 429s with backoff. With a Pro
+// key (500 RPM) the sleep drops to 0.5s, so a full run takes ~1 minute.
 import { writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { SECTORS, ALL_COIN_IDS, COIN_BY_ID } from "./config.mjs";
 
-const BASE = "https://api.coingecko.com/api/v3";
+const DEMO_KEY = process.env.COINGECKO_API_KEY || "";
+const PRO_KEY = process.env.COINGECKO_PRO_API_KEY || "";
+// Pro keys must use the Pro host; Demo keys use the public host.
+const BASE = PRO_KEY ? "https://pro-api.coingecko.com/api/v3" : "https://api.coingecko.com/api/v3";
+const CALL_DELAY_MS = PRO_KEY ? 500 : 6000;
 const OUT_DIR = join(dirname(fileURLToPath(import.meta.url)), "..", "docs", "data");
 const OUT_FILE = join(OUT_DIR, "data.json");
 
-const DEMO_KEY = process.env.COINGECKO_API_KEY || "";
-const PRO_KEY = process.env.COINGECKO_PRO_API_KEY || "";
 const headers = { Accept: "application/json" };
 if (PRO_KEY) headers["x-cg-pro-api-key"] = PRO_KEY;
 else if (DEMO_KEY) headers["x-cg-demo-api-key"] = DEMO_KEY;
@@ -66,6 +72,24 @@ function mcapAt(points, targetTs) {
   return best;
 }
 
+// Normalise one on-chain pool record (trending pools & megafilter share
+// the same attributes shape) into the flat form the dashboard renders.
+function normalizePool(p) {
+  const a = p.attributes || {};
+  return {
+    name: a.name ?? null,
+    pool_address: p.id,
+    dex: p.relationships?.dex?.data?.id ?? null,
+    price_usd: a.base_token_price_usd ? Number(a.base_token_price_usd) : null,
+    market_cap_usd: a.market_cap_usd ? Number(a.market_cap_usd) : null,
+    fdv_usd: a.fdv_usd ? Number(a.fdv_usd) : null,
+    volume_24h_usd: a.volume_usd?.h24 ? Number(a.volume_usd.h24) : null,
+    price_change_24h: a.price_change_percentage?.h24 ? Number(a.price_change_percentage.h24) : null,
+    txns_24h: (a.transactions?.h24?.buys ?? 0) + (a.transactions?.h24?.sells ?? 0) || null,
+    url: `https://www.geckoterminal.com/solana/pools/${p.id}`,
+  };
+}
+
 async function main() {
   const now = Date.now();
   const ts7d = now - 7 * 24 * 3600 * 1000;
@@ -96,7 +120,7 @@ async function main() {
       console.log(`  ⚠ history failed for ${id}: ${e.message.slice(0, 120)}`);
       history[id] = [];
     }
-    if (i < resolved.length - 1) await sleep(6000); // ~10 calls/min, free-tier safe
+    if (i < resolved.length - 1) await sleep(CALL_DELAY_MS); // rate-limit safe
   }
   console.log(`  history ok for ${historyOk}/${resolved.length} coins`);
 
@@ -170,20 +194,7 @@ async function main() {
   if (PRO_KEY || DEMO_KEY) {
     try {
       const pools = await cg("/onchain/networks/solana/trending_pools?include=base_token,quote_token,dex&page=1");
-      trendingPools = (pools.data || []).slice(0, 10).map((p) => ({
-        name: p.attributes?.name ?? null,
-        pool_address: p.id,
-        dex: p.relationships?.dex?.data?.id ?? null,
-        price_usd: p.attributes?.base_token_price_usd ? Number(p.attributes.base_token_price_usd) : null,
-        market_cap_usd: p.attributes?.market_cap_usd ? Number(p.attributes.market_cap_usd) : null,
-        fdv_usd: p.attributes?.fdv_usd ? Number(p.attributes.fdv_usd) : null,
-        volume_24h_usd: p.attributes?.volume_usd?.h24 ? Number(p.attributes.volume_usd.h24) : null,
-        price_change_24h: p.attributes?.price_change_percentage?.h24
-          ? Number(p.attributes.price_change_percentage.h24)
-          : null,
-        txns_24h: p.attributes?.transactions?.h24?.buys + p.attributes?.transactions?.h24?.sells || null,
-        url: `https://www.geckoterminal.com/solana/pools/${p.id}`,
-      }));
+      trendingPools = (pools.data || []).slice(0, 10).map(normalizePool);
       console.log(`  ${trendingPools.length} trending pools`);
     } catch (e) {
       poolsNote = `Trending pools unavailable (${e.status === 401 || e.status === 403 ? "endpoint needs a paid CoinGecko API plan" : "API error"}). Re-run with a Pro/Analyst key to include them.`;
@@ -192,6 +203,29 @@ async function main() {
   } else {
     poolsNote = "Trending pools need a CoinGecko API key — re-run with COINGECKO_API_KEY or COINGECKO_PRO_API_KEY set to include them.";
     console.log(`  (skipped: no API key)`);
+  }
+
+  // 4b) Top Solana pools by 24h volume (on-chain megafilter — Pro/Analyst
+  //     exclusive endpoint; the free Demo API does not offer it).
+  console.log("3b/4 top Solana pools by volume (megafilter)…");
+  let topPools = null;
+  let topPoolsNote = null;
+  if (PRO_KEY) {
+    try {
+      const res = await cg("/onchain/pools/megafilter?networks=solana&min_h24_volume_usd=100000&page=1");
+      topPools = (res.data || [])
+        .map(normalizePool)
+        .filter((p) => p.volume_24h_usd != null)
+        .sort((a, b) => b.volume_24h_usd - a.volume_24h_usd)
+        .slice(0, 10);
+      console.log(`  ${topPools.length} top pools by 24h volume`);
+    } catch (e) {
+      topPoolsNote = `Top pools unavailable (${e.status === 401 || e.status === 403 ? "megafilter needs a Pro/Analyst plan" : "API error"}).`;
+      console.log(`  ⚠ ${topPoolsNote}`);
+    }
+  } else {
+    topPoolsNote = "Top pools by volume use the CoinGecko on-chain megafilter, a Pro/Analyst exclusive — re-run with COINGECKO_PRO_API_KEY set to include them.";
+    console.log(`  (skipped: needs a Pro/Analyst key)`);
   }
 
   // 5) Deterministic weekly note — template text filled ONLY with computed numbers.
@@ -232,7 +266,9 @@ async function main() {
   const data = {
     generated_at: new Date(now).toISOString(),
     generated_at_label: dateStr,
-    source: "CoinGecko API (api.coingecko.com/api/v3)",
+    source: PRO_KEY
+      ? "CoinGecko Pro API (pro-api.coingecko.com/api/v3)"
+      : "CoinGecko API (api.coingecko.com/api/v3)",
     attribution: "Data by CoinGecko",
     coverage: {
       coins_requested: ALL_COIN_IDS.length,
@@ -251,6 +287,8 @@ async function main() {
     movers: { gainers_7d: gainers, losers_7d: losers },
     trending_pools: trendingPools,
     trending_pools_note: poolsNote,
+    top_pools: topPools,
+    top_pools_note: topPoolsNote,
     note: { title: `Weekly rotation note — ${dateStr}`, paragraphs },
   };
 

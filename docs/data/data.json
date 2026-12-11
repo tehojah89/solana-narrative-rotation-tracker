@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T04:24:28.657Z",
+  "generated_at": "2026-12-11T04:31:41.521Z",
   "generated_at_label": "Dec 11, 2026",
-  "source": "CoinGecko API (api.coingecko.com/api/v3)",
+  "source": "CoinGecko Pro API (pro-api.coingecko.com/api/v3)",
   "attribution": "Data by CoinGecko",
   "coverage": {
     "coins_requested": 28,
@@ -10,10 +10,10 @@
     "missing_ids": []
   },
   "totals": {
-    "market_cap": 38287663272,
+    "market_cap": 38310026542,
     "market_cap_7d": 45144746432.232635,
     "market_cap_30d": 54777117301.336655,
-    "change_7d_pct": -15.19
+    "change_7d_pct": -15.14
   },
   "sectors": [
     {
@@ -21,7 +21,7 @@
       "name": "Solana (L1)",
       "blurb": "The base asset itself — the yardstick every sector rotates against.",
       "coins": 1,
-      "market_cap": 34570654028,
+      "market_cap": 34590406489,
       "market_cap_7d": 40790454896.08355,
       "market_cap_30d": 49234592437.13267,
       "share": 90.29,
@@ -29,8 +29,8 @@
       "share_30d": 89.88,
       "share_change_7d_pp": -0.06,
       "share_change_30d_pp": 0.41,
-      "change_7d": -15.25,
-      "change_30d": -29.78,
+      "change_7d": -15.2,
+      "change_30d": -29.74,
       "top_coin": "SOL"
     },
     {
@@ -38,16 +38,16 @@
       "name": "DeFi",
       "blurb": "DEXs, liquid staking, lending and perps built on Solana.",
       "coins": 8,
-      "market_cap": 1319099631,
+      "market_cap": 1318968176,
       "market_cap_7d": 1565043520.052561,
       "market_cap_30d": 1899718871.060929,
-      "share": 3.45,
+      "share": 3.44,
       "share_7d": 3.47,
       "share_30d": 3.47,
       "share_change_7d_pp": -0.02,
-      "share_change_30d_pp": -0.02,
-      "change_7d": -15.71,
-      "change_30d": -30.56,
+      "share_change_30d_pp": -0.03,
+      "change_7d": -15.72,
+      "change_30d": -30.57,
       "top_coin": "JUP"
     },
     {
@@ -55,16 +55,16 @@
       "name": "RWA",
       "blurb": "Tokenised real-world assets with a Solana presence.",
       "coins": 1,
-      "market_cap": 1071334624,
+      "market_cap": 1074269949,
       "market_cap_7d": 1300720425.7348204,
       "market_cap_30d": 1745943808.8326414,
       "share": 2.8,
       "share_7d": 2.88,
       "share_30d": 3.19,
       "share_change_7d_pp": -0.08,
-      "share_change_30d_pp": -0.39,
-      "change_7d": -17.64,
-      "change_30d": -38.64,
+      "share_change_30d_pp": -0.38,
+      "change_7d": -17.41,
+      "change_30d": -38.47,
       "top_coin": "ONDO"
     },
     {
@@ -72,7 +72,7 @@
       "name": "DePIN",
       "blurb": "Decentralised physical infrastructure: compute, storage, wireless.",
       "coins": 5,
-      "market_cap": 918206566,
+      "market_cap": 918060581,
       "market_cap_7d": 1028320132.9446385,
       "market_cap_30d": 1331490456.3912268,
       "share": 2.4,
@@ -80,8 +80,8 @@
       "share_30d": 2.43,
       "share_change_7d_pp": 0.12,
       "share_change_30d_pp": -0.03,
-      "change_7d": -10.71,
-      "change_30d": -31.04,
+      "change_7d": -10.72,
+      "change_30d": -31.05,
       "top_coin": "RENDER"
     },
     {
@@ -89,7 +89,7 @@
       "name": "Meme",
       "blurb": "Community memecoins — the fastest-rotating corner of Solana.",
       "coins": 6,
-      "market_cap": 349631954,
+      "market_cap": 349596967,
       "market_cap_7d": 397579455.3058746,
       "market_cap_30d": 494331703.2422475,
       "share": 0.91,
@@ -97,8 +97,8 @@
       "share_30d": 0.9,
       "share_change_7d_pp": 0.03,
       "share_change_30d_pp": 0.01,
-      "change_7d": -12.06,
-      "change_30d": -29.27,
+      "change_7d": -12.07,
+      "change_30d": -29.28,
       "top_coin": "BONK"
     },
     {
@@ -106,7 +106,7 @@
       "name": "AI Agents",
       "blurb": "Agent frameworks and agent-launched tokens on Solana.",
       "coins": 4,
-      "market_cap": 41799481,
+      "market_cap": 41833906,
       "market_cap_7d": 43619210.95366831,
       "market_cap_30d": 47275261.664510295,
       "share": 0.11,
@@ -114,8 +114,8 @@
       "share_30d": 0.09,
       "share_change_7d_pp": 0.01,
       "share_change_30d_pp": 0.02,
-      "change_7d": -4.17,
-      "change_30d": -11.58,
+      "change_7d": -4.09,
+      "change_30d": -11.51,
       "top_coin": "ZEREBRO"
     },
     {
@@ -123,7 +123,7 @@
       "name": "Gaming",
       "blurb": "Games and gaming infrastructure on Solana.",
       "coins": 3,
-      "market_cap": 16936988,
+      "market_cap": 16890474,
       "market_cap_7d": 19008791.157524824,
       "market_cap_30d": 23764763.01242333,
       "share": 0.04,
@@ -131,8 +131,8 @@
       "share_30d": 0.04,
       "share_change_7d_pp": 0,
       "share_change_30d_pp": 0,
-      "change_7d": -10.9,
-      "change_30d": -28.73,
+      "change_7d": -11.14,
+      "change_30d": -28.93,
       "top_coin": "GMT"
     }
   ],
@@ -144,14 +144,14 @@
       "sector": "l1",
       "sector_name": "Solana (L1)",
       "image": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
-      "price": 58.18,
-      "market_cap": 34570654028,
+      "price": 58.22,
+      "market_cap": 34590406489,
       "market_cap_7d": 40790454896.08355,
       "market_cap_30d": 49234592437.13267,
-      "change_24h": -4.49,
+      "change_24h": -4.54,
       "change_7d": -14.84,
       "change_30d": -30.29,
-      "volume_24h": 2627815270
+      "volume_24h": 2467258517
     },
     {
       "id": "ondo-finance",
@@ -160,14 +160,14 @@
       "sector": "rwa",
       "sector_name": "RWA",
       "image": "https://coin-images.coingecko.com/coins/images/26580/large/ONDO.png?1696525656",
-      "price": 0.220017,
-      "market_cap": 1071334624,
+      "price": 0.22062,
+      "market_cap": 1074269949,
       "market_cap_7d": 1300720425.7348204,
       "market_cap_30d": 1745943808.8326414,
-      "change_24h": -4.54,
+      "change_24h": -3.99,
       "change_7d": -17.37,
       "change_30d": -40.8,
-      "volume_24h": 51637372
+      "volume_24h": 51717487
     },
     {
       "id": "jupiter-exchange-solana",
@@ -176,14 +176,14 @@
       "sector": "defi",
       "sector_name": "DeFi",
       "image": "https://coin-images.coingecko.com/coins/images/34188/large/jup.png?1704266489",
-      "price": 0.193027,
-      "market_cap": 640727614,
+      "price": 0.193038,
+      "market_cap": 640766022,
       "market_cap_7d": 787907109.4691991,
       "market_cap_30d": 846817152.8026899,
-      "change_24h": -6.73,
+      "change_24h": -6.7,
       "change_7d": -17.46,
       "change_30d": -25.44,
-      "volume_24h": 36626966
+      "volume_24h": 36520132
     },
     {
       "id": "render-token",
@@ -193,13 +193,13 @@
       "sector_name": "DePIN",
       "image": "https://coin-images.coingecko.com/coins/images/11636/large/rndr.png?1696511529",
       "price": 1.076,
-      "market_cap": 598895633,
+      "market_cap": 599142925,
       "market_cap_7d": 689270110.420782,
       "market_cap_30d": 864591116.4127251,
-      "change_24h": -5.17,
+      "change_24h": -4.78,
       "change_7d": -12.09,
       "change_30d": -33.66,
-      "volume_24h": 25573303
+      "volume_24h": 25580853
     },
     {
       "id": "raydium",
@@ -209,13 +209,13 @@
       "sector_name": "DeFi",
       "image": "https://coin-images.coingecko.com/coins/images/13928/large/PSigc4ie_400x400.jpg?1696513668",
       "price": 1.17,
-      "market_cap": 314647294,
+      "market_cap": 314914813,
       "market_cap_7d": 353161196.37961066,
       "market_cap_30d": 435413287.59335166,
-      "change_24h": -3.42,
+      "change_24h": -3.33,
       "change_7d": -9.76,
       "change_30d": -29.3,
-      "volume_24h": 12303832
+      "volume_24h": 12204924
     },
     {
       "id": "grass",
@@ -224,14 +224,14 @@
       "sector": "depin",
       "sector_name": "DePIN",
       "image": "https://coin-images.coingecko.com/coins/images/40094/large/Grass.jpg?1725697048",
-      "price": 0.302403,
-      "market_cap": 221939704,
+      "price": 0.301784,
+      "market_cap": 221485845,
       "market_cap_7d": 231708224.34051207,
       "market_cap_30d": 327149331.77836204,
-      "change_24h": 6.39,
+      "change_24h": 6.46,
       "change_7d": -4.48,
       "change_30d": -35.72,
-      "volume_24h": 19694467
+      "volume_24h": 21062164
     },
     {
       "id": "bonk",
@@ -241,13 +241,13 @@
       "sector_name": "Meme",
       "image": "https://coin-images.coingecko.com/coins/images/28600/large/bonk.jpg?1696527587",
       "price": 0.00000187,
-      "market_cap": 164708711,
+      "market_cap": 164935271,
       "market_cap_7d": 180874154.7565344,
       "market_cap_30d": 240556126.0336542,
-      "change_24h": -1.44,
+      "change_24h": -1.42,
       "change_7d": -8.66,
       "change_30d": -34.13,
-      "volume_24h": 14458529
+      "volume_24h": 14395192
     },
     {
       "id": "dogwifcoin",
@@ -256,14 +256,14 @@
       "sector": "meme",
       "sector_name": "Meme",
       "image": "https://coin-images.coingecko.com/coins/images/33566/large/dogwifhat.jpg?1702499428",
-      "price": 0.116228,
-      "market_cap": 116103228,
+      "price": 0.116057,
+      "market_cap": 115932484,
       "market_cap_7d": 135029368.3838033,
       "market_cap_30d": 155010309.7720083,
-      "change_24h": -1.23,
+      "change_24h": -1.62,
       "change_7d": -14.76,
       "change_30d": -26.58,
-      "volume_24h": 32544993
+      "volume_24h": 32403709
     },
     {
       "id": "kamino",
@@ -272,14 +272,14 @@
       "sector": "defi",
       "sector_name": "DeFi",
       "image": "https://coin-images.coingecko.com/coins/images/35801/large/Kamino_200x200.png?1767944671",
-      "price": 0.01845687,
-      "market_cap": 114205031,
+      "price": 0.01844572,
+      "market_cap": 114136029,
       "market_cap_7d": 134317922.6686198,
       "market_cap_30d": 188246451.31512117,
-      "change_24h": -3.47,
+      "change_24h": -3.53,
       "change_7d": -15.6,
       "change_30d": -43.16,
-      "volume_24h": 2569919
+      "volume_24h": 2531816
     },
     {
       "id": "meteora",
@@ -288,14 +288,14 @@
       "sector": "defi",
       "sector_name": "DeFi",
       "image": "https://coin-images.coingecko.com/coins/images/69110/large/meteora.png?1757517561",
-      "price": 0.170313,
-      "market_cap": 97510278,
+      "price": 0.170183,
+      "market_cap": 97435718,
       "market_cap_7d": 92275740.00464489,
       "market_cap_30d": 166502216.1474263,
-      "change_24h": -0.59,
+      "change_24h": -1.11,
       "change_7d": 5.62,
       "change_30d": -45.2,
-      "volume_24h": 5628326
+      "volume_24h": 5525381
     },
     {
       "id": "jito-governance-token",
@@ -304,14 +304,14 @@
       "sector": "defi",
       "sector_name": "DeFi",
       "image": "https://coin-images.coingecko.com/coins/images/33228/large/jto.png?1701137022",
-      "price": 0.154755,
-      "market_cap": 85471702,
+      "price": 0.15437,
+      "market_cap": 85259046,
       "market_cap_7d": 116481950.3276117,
       "market_cap_30d": 177530677.3805696,
-      "change_24h": -0.08,
+      "change_24h": -0.21,
       "change_7d": -24.84,
       "change_30d": -54.04,
-      "volume_24h": 25792229
+      "volume_24h": 25850442
     },
     {
       "id": "orca",
@@ -320,14 +320,14 @@
       "sector": "defi",
       "sector_name": "DeFi",
       "image": "https://coin-images.coingecko.com/coins/images/17547/large/Orca_Logo.png?1696517083",
-      "price": 1.009,
-      "market_cap": 61350813,
+      "price": 1.008,
+      "market_cap": 61270080,
       "market_cap_7d": 73806010.67961575,
       "market_cap_30d": 76820166.46171267,
-      "change_24h": -2.65,
+      "change_24h": -2.92,
       "change_7d": -16.41,
       "change_30d": -21.05,
-      "volume_24h": 6132923
+      "volume_24h": 6139059
     },
     {
       "id": "helium",
@@ -336,14 +336,14 @@
       "sector": "depin",
       "sector_name": "DePIN",
       "image": "https://coin-images.coingecko.com/coins/images/4284/large/helium_logo_use.png?1748092589",
-      "price": 0.181523,
-      "market_cap": 37637716,
+      "price": 0.181612,
+      "market_cap": 37656204,
       "market_cap_7d": 39848683.236577526,
       "market_cap_30d": 50535687.08324869,
-      "change_24h": -1.89,
+      "change_24h": -1.83,
       "change_7d": -4.73,
       "change_30d": -27.92,
-      "volume_24h": 2137457
+      "volume_24h": 2137592
     },
     {
       "id": "io",
@@ -352,14 +352,14 @@
       "sector": "depin",
       "sector_name": "DePIN",
       "image": "https://coin-images.coingecko.com/coins/images/37754/large/io_blackbg.png?1715446363",
-      "price": 0.070946,
-      "market_cap": 31357316,
+      "price": 0.07103,
+      "market_cap": 31394384,
       "market_cap_7d": 38827806.727422506,
       "market_cap_30d": 49486697.0432575,
-      "change_24h": -4.32,
+      "change_24h": -4.5,
       "change_7d": -18.35,
       "change_30d": -40.24,
-      "volume_24h": 4910817
+      "volume_24h": 4701440
     },
     {
       "id": "nosana",
@@ -368,14 +368,14 @@
       "sector": "depin",
       "sector_name": "DePIN",
       "image": "https://coin-images.coingecko.com/coins/images/22553/large/POfb_I4u_400x400.jpg?1696521873",
-      "price": 0.283763,
-      "market_cap": 28376197,
+      "price": 0.283813,
+      "market_cap": 28381223,
       "market_cap_7d": 28665308.21934449,
       "market_cap_30d": 39727624.07363345,
-      "change_24h": 2.11,
+      "change_24h": 2.15,
       "change_7d": -0.65,
       "change_30d": -28.63,
-      "volume_24h": 247992
+      "volume_24h": 248052
     },
     {
       "id": "book-of-meme",
@@ -384,14 +384,14 @@
       "sector": "meme",
       "sector_name": "Meme",
       "image": "https://coin-images.coingecko.com/coins/images/36071/large/bome.png?1710407255",
-      "price": 0.00040114,
-      "market_cap": 27678327,
+      "price": 0.00040021,
+      "market_cap": 27614419,
       "market_cap_7d": 35243503.891192846,
       "market_cap_30d": 41579130.70712061,
-      "change_24h": -3.68,
+      "change_24h": -3.92,
       "change_7d": -18.91,
       "change_30d": -34.26,
-      "volume_24h": 4291548
+      "volume_24h": 4258823
     },
     {
       "id": "popcat",
@@ -400,14 +400,14 @@
       "sector": "meme",
       "sector_name": "Meme",
       "image": "https://coin-images.coingecko.com/coins/images/33760/large/image.jpg?1702964227",
-      "price": 0.02404133,
-      "market_cap": 23559994,
+      "price": 0.02400176,
+      "market_cap": 23521217,
       "market_cap_7d": 27407388.58011141,
       "market_cap_30d": 32511888.110725325,
-      "change_24h": -3.89,
+      "change_24h": -4.11,
       "change_7d": -14.07,
       "change_30d": -30.07,
-      "volume_24h": 3597165
+      "volume_24h": 3579850
     },
     {
       "id": "zerebro",
@@ -416,14 +416,14 @@
       "sector": "ai-agents",
       "sector_name": "AI Agents",
       "image": "https://coin-images.coingecko.com/coins/images/51289/large/zerebro_2.png?1730588883",
-      "price": 0.02236747,
-      "market_cap": 22366227,
+      "price": 0.02235567,
+      "market_cap": 22354433,
       "market_cap_7d": 20573885.825051386,
       "market_cap_30d": 23619085.10480982,
-      "change_24h": -5.65,
+      "change_24h": -4.68,
       "change_7d": 9.54,
       "change_30d": -5.59,
-      "volume_24h": 5409233
+      "volume_24h": 5424723
     },
     {
       "id": "stepn",
@@ -432,14 +432,14 @@
       "sector": "gaming",
       "sector_name": "Gaming",
       "image": "https://coin-images.coingecko.com/coins/images/23597/large/token-gmt-200x200.png?1703153841",
-      "price": 0.00433843,
-      "market_cap": 13498594,
+      "price": 0.0043235,
+      "market_cap": 13452150,
       "market_cap_7d": 15189271.971796831,
       "market_cap_30d": 18784412.04523155,
-      "change_24h": -1.26,
+      "change_24h": -1.43,
       "change_7d": -10.54,
       "change_30d": -28.29,
-      "volume_24h": 3393963
+      "volume_24h": 3387819
     },
     {
       "id": "gigachad-2",
@@ -448,14 +448,14 @@
       "sector": "meme",
       "sector_name": "Meme",
       "image": "https://coin-images.coingecko.com/coins/images/34755/large/IMG_0015.png?1705957165",
-      "price": 0.00118336,
-      "market_cap": 11365163,
+      "price": 0.00118439,
+      "market_cap": 11375036,
       "market_cap_7d": 11895305.997399198,
       "market_cap_30d": 15785152.439599494,
-      "change_24h": -4.45,
+      "change_24h": -4.63,
       "change_7d": -4.21,
       "change_30d": -30.28,
-      "volume_24h": 1441632
+      "volume_24h": 1440191
     },
     {
       "id": "goatseus-maximus",
@@ -464,14 +464,14 @@
       "sector": "ai-agents",
       "sector_name": "AI Agents",
       "image": "https://coin-images.coingecko.com/coins/images/50717/large/GOAT_LOGO_NEW.jpg?1731292759",
-      "price": 0.00977088,
-      "market_cap": 9770636,
+      "price": 0.00979749,
+      "market_cap": 9797248,
       "market_cap_7d": 11303854.396425784,
       "market_cap_30d": 12245429.857113125,
-      "change_24h": -3.35,
+      "change_24h": -2.94,
       "change_7d": -12.58,
       "change_30d": -22.74,
-      "volume_24h": 1305306
+      "volume_24h": 1308782
     },
     {
       "id": "griffain",
@@ -480,14 +480,14 @@
       "sector": "ai-agents",
       "sector_name": "AI Agents",
       "image": "https://coin-images.coingecko.com/coins/images/52547/large/aAp7HijF4Uf1SkZO3FsVMyrbBc5kux_0vIlI7Amxiu7ygza2T_Swtp8bA2KoL_yU0YWw7c52LG9wflD7b5KMZ6GNJgDtgQfmMKy75SBQ5ldIHl6qffC9SNWqKyvqKQJ5sWZgJnXztPPsuJD_IVTTdPlabPlxxuNq7OAxQcjCbRxnge3tim3QyyIrc5vTOzWR93BoZVf0pd7EzwziVlhzov.jpg?1733590142",
-      "price": 0.00819461,
-      "market_cap": 8193327,
+      "price": 0.00821802,
+      "market_cap": 8216736,
       "market_cap_7d": 10134370.630920827,
       "market_cap_30d": 9824158.555505903,
-      "change_24h": -3.33,
+      "change_24h": -3.13,
       "change_7d": -14.26,
       "change_30d": -19.77,
-      "volume_24h": 2575985
+      "volume_24h": 2566760
     },
     {
       "id": "ponke",
@@ -496,14 +496,14 @@
       "sector": "meme",
       "sector_name": "Meme",
       "image": "https://coin-images.coingecko.com/coins/images/33929/large/ponke-logo.png?1747200908",
-      "price": 0.01119024,
-      "market_cap": 6216531,
+      "price": 0.01119385,
+      "market_cap": 6218540,
       "market_cap_7d": 7129733.696833435,
       "market_cap_30d": 8889096.179139575,
       "change_24h": 1.57,
       "change_7d": -12.23,
       "change_30d": -33.77,
-      "volume_24h": 1729757
+      "volume_24h": 1719695
     },
     {
       "id": "drift-protocol",
@@ -512,14 +512,14 @@
       "sector": "defi",
       "sector_name": "DeFi",
       "image": "https://coin-images.coingecko.com/coins/images/37509/large/DRIFT.png?1715842607",
-      "price": 0.00706571,
-      "market_cap": 5186899,
+      "price": 0.00706513,
+      "market_cap": 5186468,
       "market_cap_7d": 7093590.523259202,
       "market_cap_30d": 8388919.360057514,
-      "change_24h": -4.44,
+      "change_24h": -4.2,
       "change_7d": -26.48,
       "change_30d": -41.06,
-      "volume_24h": 2022637
+      "volume_24h": 2019095
     },
     {
       "id": "star-atlas",
@@ -529,13 +529,13 @@
       "sector_name": "Gaming",
       "image": "https://coin-images.coingecko.com/coins/images/17659/large/Icon_Reverse.png?1696517190",
       "price": 0.0000789,
-      "market_cap": 2112067,
+      "market_cap": 2112006,
       "market_cap_7d": 2370828.315964211,
       "market_cap_30d": 2874714.044122012,
       "change_24h": -0.05,
       "change_7d": -9.25,
       "change_30d": -29.03,
-      "volume_24h": 165409
+      "volume_24h": 164982
     },
     {
       "id": "elizaos",
@@ -544,14 +544,14 @@
       "sector": "ai-agents",
       "sector_name": "AI Agents",
       "image": "https://coin-images.coingecko.com/coins/images/70556/large/elizaOS_token_logo_high_quality.png?1763494093",
-      "price": 0.00019637,
-      "market_cap": 1469291,
+      "price": 0.00019586,
+      "market_cap": 1465489,
       "market_cap_7d": 1607100.1012703152,
       "market_cap_30d": 1586588.1470814473,
-      "change_24h": 1.7,
+      "change_24h": 1.8,
       "change_7d": -5.39,
       "change_30d": -13.17,
-      "volume_24h": 514495
+      "volume_24h": 514487
     },
     {
       "id": "aurory",
@@ -560,14 +560,14 @@
       "sector": "gaming",
       "sector_name": "Gaming",
       "image": "https://coin-images.coingecko.com/coins/images/19324/large/Ico_Blanc_%281%29.png?1713464485",
-      "price": 0.01419099,
-      "market_cap": 1326327,
+      "price": 0.0141909,
+      "market_cap": 1326318,
       "market_cap_7d": 1448690.869763786,
       "market_cap_30d": 2105636.9230697663,
       "change_24h": -4.46,
       "change_7d": -8.43,
       "change_30d": -37.17,
-      "volume_24h": 1608.74
+      "volume_24h": 1608.73
     },
     {
       "id": "sanctum",
@@ -595,14 +595,14 @@
         "sector": "ai-agents",
         "sector_name": "AI Agents",
         "image": "https://coin-images.coingecko.com/coins/images/51289/large/zerebro_2.png?1730588883",
-        "price": 0.02236747,
-        "market_cap": 22366227,
+        "price": 0.02235567,
+        "market_cap": 22354433,
         "market_cap_7d": 20573885.825051386,
         "market_cap_30d": 23619085.10480982,
-        "change_24h": -5.65,
+        "change_24h": -4.68,
         "change_7d": 9.54,
         "change_30d": -5.59,
-        "volume_24h": 5409233
+        "volume_24h": 5424723
       },
       {
         "id": "meteora",
@@ -611,14 +611,14 @@
         "sector": "defi",
         "sector_name": "DeFi",
         "image": "https://coin-images.coingecko.com/coins/images/69110/large/meteora.png?1757517561",
-        "price": 0.170313,
-        "market_cap": 97510278,
+        "price": 0.170183,
+        "market_cap": 97435718,
         "market_cap_7d": 92275740.00464489,
         "market_cap_30d": 166502216.1474263,
-        "change_24h": -0.59,
+        "change_24h": -1.11,
         "change_7d": 5.62,
         "change_30d": -45.2,
-        "volume_24h": 5628326
+        "volume_24h": 5525381
       },
       {
         "id": "nosana",
@@ -627,14 +627,14 @@
         "sector": "depin",
         "sector_name": "DePIN",
         "image": "https://coin-images.coingecko.com/coins/images/22553/large/POfb_I4u_400x400.jpg?1696521873",
-        "price": 0.283763,
-        "market_cap": 28376197,
+        "price": 0.283813,
+        "market_cap": 28381223,
         "market_cap_7d": 28665308.21934449,
         "market_cap_30d": 39727624.07363345,
-        "change_24h": 2.11,
+        "change_24h": 2.15,
         "change_7d": -0.65,
         "change_30d": -28.63,
-        "volume_24h": 247992
+        "volume_24h": 248052
       },
       {
         "id": "gigachad-2",
@@ -643,14 +643,14 @@
         "sector": "meme",
         "sector_name": "Meme",
         "image": "https://coin-images.coingecko.com/coins/images/34755/large/IMG_0015.png?1705957165",
-        "price": 0.00118336,
-        "market_cap": 11365163,
+        "price": 0.00118439,
+        "market_cap": 11375036,
         "market_cap_7d": 11895305.997399198,
         "market_cap_30d": 15785152.439599494,
-        "change_24h": -4.45,
+        "change_24h": -4.63,
         "change_7d": -4.21,
         "change_30d": -30.28,
-        "volume_24h": 1441632
+        "volume_24h": 1440191
       },
       {
         "id": "grass",
@@ -659,14 +659,14 @@
         "sector": "depin",
         "sector_name": "DePIN",
         "image": "https://coin-images.coingecko.com/coins/images/40094/large/Grass.jpg?1725697048",
-        "price": 0.302403,
-        "market_cap": 221939704,
+        "price": 0.301784,
+        "market_cap": 221485845,
         "market_cap_7d": 231708224.34051207,
         "market_cap_30d": 327149331.77836204,
-        "change_24h": 6.39,
+        "change_24h": 6.46,
         "change_7d": -4.48,
         "change_30d": -35.72,
-        "volume_24h": 19694467
+        "volume_24h": 21062164
       }
     ],
     "losers_7d": [
@@ -677,14 +677,14 @@
         "sector": "defi",
         "sector_name": "DeFi",
         "image": "https://coin-images.coingecko.com/coins/images/37509/large/DRIFT.png?1715842607",
-        "price": 0.00706571,
-        "market_cap": 5186899,
+        "price": 0.00706513,
+        "market_cap": 5186468,
         "market_cap_7d": 7093590.523259202,
         "market_cap_30d": 8388919.360057514,
-        "change_24h": -4.44,
+        "change_24h": -4.2,
         "change_7d": -26.48,
         "change_30d": -41.06,
-        "volume_24h": 2022637
+        "volume_24h": 2019095
       },
       {
         "id": "jito-governance-token",
@@ -693,14 +693,14 @@
         "sector": "defi",
         "sector_name": "DeFi",
         "image": "https://coin-images.coingecko.com/coins/images/33228/large/jto.png?1701137022",
-        "price": 0.154755,
-        "market_cap": 85471702,
+        "price": 0.15437,
+        "market_cap": 85259046,
         "market_cap_7d": 116481950.3276117,
         "market_cap_30d": 177530677.3805696,
-        "change_24h": -0.08,
+        "change_24h": -0.21,
         "change_7d": -24.84,
         "change_30d": -54.04,
-        "volume_24h": 25792229
+        "volume_24h": 25850442
       },
       {
         "id": "book-of-meme",
@@ -709,14 +709,14 @@
         "sector": "meme",
         "sector_name": "Meme",
         "image": "https://coin-images.coingecko.com/coins/images/36071/large/bome.png?1710407255",
-        "price": 0.00040114,
-        "market_cap": 27678327,
+        "price": 0.00040021,
+        "market_cap": 27614419,
         "market_cap_7d": 35243503.891192846,
         "market_cap_30d": 41579130.70712061,
-        "change_24h": -3.68,
+        "change_24h": -3.92,
         "change_7d": -18.91,
         "change_30d": -34.26,
-        "volume_24h": 4291548
+        "volume_24h": 4258823
       },
       {
         "id": "io",
@@ -725,14 +725,14 @@
         "sector": "depin",
         "sector_name": "DePIN",
         "image": "https://coin-images.coingecko.com/coins/images/37754/large/io_blackbg.png?1715446363",
-        "price": 0.070946,
-        "market_cap": 31357316,
+        "price": 0.07103,
+        "market_cap": 31394384,
         "market_cap_7d": 38827806.727422506,
         "market_cap_30d": 49486697.0432575,
-        "change_24h": -4.32,
+        "change_24h": -4.5,
         "change_7d": -18.35,
         "change_30d": -40.24,
-        "volume_24h": 4910817
+        "volume_24h": 4701440
       },
       {
         "id": "jupiter-exchange-solana",
@@ -741,26 +741,270 @@
         "sector": "defi",
         "sector_name": "DeFi",
         "image": "https://coin-images.coingecko.com/coins/images/34188/large/jup.png?1704266489",
-        "price": 0.193027,
-        "market_cap": 640727614,
+        "price": 0.193038,
+        "market_cap": 640766022,
         "market_cap_7d": 787907109.4691991,
         "market_cap_30d": 846817152.8026899,
-        "change_24h": -6.73,
+        "change_24h": -6.7,
         "change_7d": -17.46,
         "change_30d": -25.44,
-        "volume_24h": 36626966
+        "volume_24h": 36520132
       }
     ]
   },
-  "trending_pools": null,
-  "trending_pools_note": "Trending pools need a CoinGecko API key — re-run with COINGECKO_API_KEY or COINGECKO_PRO_API_KEY set to include them.",
+  "trending_pools": [
+    {
+      "name": "TWO / SOL",
+      "pool_address": "solana_HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+      "dex": "pumpswap",
+      "price_usd": 0.0014749881057652737,
+      "market_cap_usd": 1414443.62801222,
+      "fdv_usd": 1414443.42601064,
+      "volume_24h_usd": 3245771.93831492,
+      "price_change_24h": 116.056,
+      "txns_24h": 47460,
+      "url": "https://www.geckoterminal.com/solana/pools/solana_HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo"
+    },
+    {
+      "name": "QEPE / WBTC",
+      "pool_address": "solana_ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG",
+      "dex": "pumpswap",
+      "price_usd": 0.0002041842585582907,
+      "market_cap_usd": null,
+      "fdv_usd": 196249.764815362,
+      "volume_24h_usd": 2659755.44192882,
+      "price_change_24h": -75.312,
+      "txns_24h": 47883,
+      "url": "https://www.geckoterminal.com/solana/pools/solana_ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG"
+    },
+    {
+      "name": "bob / SOL",
+      "pool_address": "solana_AhmnZve8AngAptHaQUxbxzKh47LnBGrUfY8WZS5MoT1G",
+      "dex": "pumpswap",
+      "price_usd": 0.00013537452986240784,
+      "market_cap_usd": null,
+      "fdv_usd": 133797.508302947,
+      "volume_24h_usd": 2335975.78417523,
+      "price_change_24h": 502.94,
+      "txns_24h": 57612,
+      "url": "https://www.geckoterminal.com/solana/pools/solana_AhmnZve8AngAptHaQUxbxzKh47LnBGrUfY8WZS5MoT1G"
+    },
+    {
+      "name": "PINO / SOL",
+      "pool_address": "solana_BHKyty1uDDxSwAkhkefn8ZwNQZjfQrmC672D2UW874dD",
+      "dex": "pumpswap",
+      "price_usd": 0.0015361534552459505,
+      "market_cap_usd": null,
+      "fdv_usd": 1419419.92201039,
+      "volume_24h_usd": 373696.256642814,
+      "price_change_24h": -4.355,
+      "txns_24h": 9623,
+      "url": "https://www.geckoterminal.com/solana/pools/solana_BHKyty1uDDxSwAkhkefn8ZwNQZjfQrmC672D2UW874dD"
+    },
+    {
+      "name": "CLAUDIA / SOL",
+      "pool_address": "solana_Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "dex": "pumpswap",
+      "price_usd": 0.011485624690632034,
+      "market_cap_usd": 10867823.4329047,
+      "fdv_usd": 10867823.3729685,
+      "volume_24h_usd": 760962.758559815,
+      "price_change_24h": -15.175,
+      "txns_24h": 6920,
+      "url": "https://www.geckoterminal.com/solana/pools/solana_Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr"
+    },
+    {
+      "name": "FUNNY / SOL",
+      "pool_address": "solana_DNbigxWkHfPoV3e2VXgdAFD1vNHu1tkhNB7qBxYAUFgc",
+      "dex": "pumpswap",
+      "price_usd": 0.0004838003133559897,
+      "market_cap_usd": 472646.05195437,
+      "fdv_usd": 472646.048370582,
+      "volume_24h_usd": 78528.2880509276,
+      "price_change_24h": 25.071,
+      "txns_24h": 69331,
+      "url": "https://www.geckoterminal.com/solana/pools/solana_DNbigxWkHfPoV3e2VXgdAFD1vNHu1tkhNB7qBxYAUFgc"
+    },
+    {
+      "name": "Punch / SOL",
+      "pool_address": "solana_A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+      "dex": "pumpswap",
+      "price_usd": 0.0005014209170043955,
+      "market_cap_usd": 502348.143512294,
+      "fdv_usd": 502348.143472023,
+      "volume_24h_usd": 330078.402465652,
+      "price_change_24h": 49.905,
+      "txns_24h": 4765,
+      "url": "https://www.geckoterminal.com/solana/pools/solana_A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq"
+    },
+    {
+      "name": "Poppy / SOL",
+      "pool_address": "solana_GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL",
+      "dex": "pumpswap",
+      "price_usd": 0.0003627017813024777,
+      "market_cap_usd": 348983.064948778,
+      "fdv_usd": 348982.759482807,
+      "volume_24h_usd": 936024.424972913,
+      "price_change_24h": 199.645,
+      "txns_24h": 19430,
+      "url": "https://www.geckoterminal.com/solana/pools/solana_GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL"
+    },
+    {
+      "name": "STONK / SOL",
+      "pool_address": "solana_AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
+      "dex": "orca",
+      "price_usd": 0.05603569238569276,
+      "market_cap_usd": 42473093.7753386,
+      "fdv_usd": 42471666.7423597,
+      "volume_24h_usd": 1072887.70363526,
+      "price_change_24h": -14.081,
+      "txns_24h": 10347,
+      "url": "https://www.geckoterminal.com/solana/pools/solana_AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg"
+    },
+    {
+      "name": "SHRINCS / WBTC",
+      "pool_address": "solana_FV7dYygZZS9vKmZxSeCqUrNNkUXBBCurWaQM2rTqgSNc",
+      "dex": "pumpswap",
+      "price_usd": 0.00007275536512661466,
+      "market_cap_usd": null,
+      "fdv_usd": 70284.2624398854,
+      "volume_24h_usd": 1308392.70899763,
+      "price_change_24h": -71.639,
+      "txns_24h": 21954,
+      "url": "https://www.geckoterminal.com/solana/pools/solana_FV7dYygZZS9vKmZxSeCqUrNNkUXBBCurWaQM2rTqgSNc"
+    }
+  ],
+  "trending_pools_note": null,
+  "top_pools": [
+    {
+      "name": "SPCX / USDC",
+      "pool_address": "solana_FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza",
+      "dex": "raydium-clmm",
+      "price_usd": 136.13064829,
+      "market_cap_usd": 14730735.844796,
+      "fdv_usd": 14767421.1373823,
+      "volume_24h_usd": 3881577.41977516,
+      "price_change_24h": -1.01,
+      "txns_24h": 23116,
+      "url": "https://www.geckoterminal.com/solana/pools/solana_FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza"
+    },
+    {
+      "name": "MOONCAT / WBTC",
+      "pool_address": "solana_1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH",
+      "dex": "pumpswap",
+      "price_usd": 0.0006753899052,
+      "market_cap_usd": null,
+      "fdv_usd": 665033.112768448,
+      "volume_24h_usd": 3669347.20437031,
+      "price_change_24h": 1456.24,
+      "txns_24h": 68398,
+      "url": "https://www.geckoterminal.com/solana/pools/solana_1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH"
+    },
+    {
+      "name": "TWO / SOL",
+      "pool_address": "solana_HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+      "dex": "pumpswap",
+      "price_usd": 0.001474988106,
+      "market_cap_usd": 1414443.62801222,
+      "fdv_usd": 1414443.42601064,
+      "volume_24h_usd": 3245771.93831492,
+      "price_change_24h": 116.06,
+      "txns_24h": 47460,
+      "url": "https://www.geckoterminal.com/solana/pools/solana_HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo"
+    },
+    {
+      "name": "QEPE / WBTC",
+      "pool_address": "solana_ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG",
+      "dex": "pumpswap",
+      "price_usd": 0.0002031432062,
+      "market_cap_usd": null,
+      "fdv_usd": 196249.764815362,
+      "volume_24h_usd": 2659755.44192882,
+      "price_change_24h": -75.31,
+      "txns_24h": 47883,
+      "url": "https://www.geckoterminal.com/solana/pools/solana_ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG"
+    },
+    {
+      "name": "bob / SOL",
+      "pool_address": "solana_AhmnZve8AngAptHaQUxbxzKh47LnBGrUfY8WZS5MoT1G",
+      "dex": "pumpswap",
+      "price_usd": 0.0001368263713,
+      "market_cap_usd": null,
+      "fdv_usd": 133797.508302947,
+      "volume_24h_usd": 2335975.78417523,
+      "price_change_24h": 502.94,
+      "txns_24h": 57612,
+      "url": "https://www.geckoterminal.com/solana/pools/solana_AhmnZve8AngAptHaQUxbxzKh47LnBGrUfY8WZS5MoT1G"
+    },
+    {
+      "name": "BITPE / SOL",
+      "pool_address": "solana_BMjsP7h1TerxAipU2sakiEw2T1NnriVhHYfSEK3CZ5Ds",
+      "dex": "pumpswap",
+      "price_usd": 0.001938386622,
+      "market_cap_usd": null,
+      "fdv_usd": 1931721.98370069,
+      "volume_24h_usd": 2205659.1062123,
+      "price_change_24h": 609.66,
+      "txns_24h": 176867,
+      "url": "https://www.geckoterminal.com/solana/pools/solana_BMjsP7h1TerxAipU2sakiEw2T1NnriVhHYfSEK3CZ5Ds"
+    },
+    {
+      "name": "TRUMP / USDC",
+      "pool_address": "solana_3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+      "dex": "meteora",
+      "price_usd": 0.7444925409,
+      "market_cap_usd": 233672411.384368,
+      "fdv_usd": 744491561.868463,
+      "volume_24h_usd": 1027146.92730075,
+      "price_change_24h": -3.23,
+      "txns_24h": 3697,
+      "url": "https://www.geckoterminal.com/solana/pools/solana_3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9"
+    },
+    {
+      "name": "ETCHY / SOL",
+      "pool_address": "solana_3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN",
+      "dex": "meteora",
+      "price_usd": 0.006189181823,
+      "market_cap_usd": 5448597.67302948,
+      "fdv_usd": 5444376.25307473,
+      "volume_24h_usd": 960510.949570684,
+      "price_change_24h": 82.26,
+      "txns_24h": 8080,
+      "url": "https://www.geckoterminal.com/solana/pools/solana_3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN"
+    },
+    {
+      "name": "Poppy / SOL",
+      "pool_address": "solana_GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL",
+      "dex": "pumpswap",
+      "price_usd": 0.0003624573075,
+      "market_cap_usd": 348747.838047719,
+      "fdv_usd": 348747.532787643,
+      "volume_24h_usd": 936015.206410147,
+      "price_change_24h": 199.44,
+      "txns_24h": 19429,
+      "url": "https://www.geckoterminal.com/solana/pools/solana_GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL"
+    },
+    {
+      "name": "JOB / SOL",
+      "pool_address": "solana_HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+      "dex": "pumpswap",
+      "price_usd": 0.00281256684,
+      "market_cap_usd": 2739725.78019907,
+      "fdv_usd": 2739685.55579148,
+      "volume_24h_usd": 775299.603276667,
+      "price_change_24h": -16.81,
+      "txns_24h": 16236,
+      "url": "https://www.geckoterminal.com/solana/pools/solana_HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8"
+    }
+  ],
+  "top_pools_note": null,
   "note": {
     "title": "Weekly rotation note — Dec 11, 2026",
     "paragraphs": [
-      "This week, DePIN gained the most mindshare on Solana, rising +0.12 percentage points of tracked market cap (from 2.28% to 2.4%). RWA lost the most, down -0.08 pp (from 2.88% to 2.8%).",
-      "The 28 tracked Solana-native assets are worth $38,287,663,272 in total, down 15.19% over the past 7 days. Solana itself (SOL) still dominates at 90.29% of the tracked universe.",
+      "This week, DePIN gained the most mindshare on Solana, rising +0.12 percentage points of tracked market cap (from 2.28% to 2.4%). RWA lost the most, down 0.08 pp (from 2.88% to 2.8%).",
+      "The 28 tracked Solana-native assets are worth $38,310,026,542 in total, down 15.14% over the past 7 days. Solana itself (SOL) still dominates at 90.29% of the tracked universe.",
       "Biggest 7-day mover: Zerebro (ZEREBRO) at +9.54%. Weakest: Drift (DRIFT) at -26.48%.",
-      "Meme coins now account for 0.91% of tracked Solana market cap, versus 0.9% a month ago (+0.01 pp) — the clearest rotation signal in this week's data.",
+      "Meme coins now account for 0.91% of tracked Solana market cap, versus 0.9% a month ago (+0.01 pp).",
       "Rotation is measured as each sector's share of total tracked market cap, so a sector can gain share even in a down week if it falls less than the rest. Stablecoins and wrapped/bridged assets are excluded by design."
     ]
   }

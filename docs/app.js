@@ -75,13 +75,13 @@ function renderSectors(d) {
     .filter((s) => s.id !== "l1")
     .map((s) => ({
       ...s,
-      exShare: exTotal ? pct((s.market_cap / exTotal) * 100) : null,
-      exShare7: exTotal7 ? pct((s.market_cap_7d / exTotal7) * 100) : null,
+      exShare: exTotal ? Math.round((s.market_cap / exTotal) * 10000) / 100 : null,
+      exShare7: exTotal7 ? Math.round((s.market_cap_7d / exTotal7) * 10000) / 100 : null,
     }))
     .sort((a, b) => (b.exShare || 0) - (a.exShare || 0));
   const maxEx = Math.max(...exSectors.map((s) => s.exShare || 0), 1);
   $("#share-bars-exsol").innerHTML = exSectors.map((s) => {
-    const dpp = s.exShare != null && s.exShare7 != null ? pp(s.exShare - s.exShare7) : null;
+    const dpp = s.exShare != null && s.exShare7 != null ? Math.round((s.exShare - s.exShare7) * 100) / 100 : null;
     return `
     <div class="bar-row">
       <span>${esc(s.name)}</span>
@@ -108,16 +108,11 @@ function renderNote(d) {
   $("#note").innerHTML = d.note.paragraphs.map((p) => `<p>${esc(p)}</p>`).join("");
 }
 
-function renderPools(d) {
-  const el = $("#pools");
-  if (!d.trending_pools || !d.trending_pools.length) {
-    el.innerHTML = `<div class="empty-note">${esc(d.trending_pools_note || "No trending-pool data in this snapshot.")}</div>`;
-    return;
-  }
-  el.innerHTML = `<div class="table-wrap"><table class="pool-table"><thead><tr>
+function poolTable(pools) {
+  return `<div class="table-wrap"><table class="pool-table"><thead><tr>
     <th>Pool</th><th>DEX</th><th class="num">Price</th><th class="num">Market cap</th>
     <th class="num">Volume 24h</th><th class="num">24h</th><th class="num">Txns 24h</th>
-  </tr></thead><tbody>${d.trending_pools.map((p) => `
+  </tr></thead><tbody>${pools.map((p) => `
     <tr>
       <td><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.name)}</a></td>
       <td>${esc(p.dex)}</td>
@@ -127,6 +122,21 @@ function renderPools(d) {
       <td class="num ${cls(p.price_change_24h)}">${fmtPct(p.price_change_24h, true)}</td>
       <td class="num">${p.txns_24h?.toLocaleString("en-US") ?? "—"}</td>
     </tr>`).join("")}</tbody></table></div>`;
+}
+
+function renderPools(d) {
+  const el = $("#pools");
+  if (!d.trending_pools || !d.trending_pools.length) {
+    el.innerHTML = `<div class="empty-note">${esc(d.trending_pools_note || "No trending-pool data in this snapshot.")}</div>`;
+  } else {
+    el.innerHTML = poolTable(d.trending_pools);
+  }
+  const top = $("#top-pools");
+  if (!d.top_pools || !d.top_pools.length) {
+    top.innerHTML = `<div class="empty-note">${esc(d.top_pools_note || "No top-pool data in this snapshot.")}</div>`;
+  } else {
+    top.innerHTML = poolTable(d.top_pools);
+  }
 }
 
 function renderCoins(d) {

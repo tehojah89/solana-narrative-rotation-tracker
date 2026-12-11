@@ -49,6 +49,9 @@ Open http://localhost:8080 — the dashboard renders from `docs/data/data.json`.
 | `GET /coins/markets?ids=…&price_change_percentage=24h,7d,30d` | Live snapshot: price, market cap, 24h/7d/30d changes, volume for all 28 curated coins (1 call). |
 | `GET /coins/{id}/market_chart?days=30&interval=daily` | 30-day daily market-cap history per coin — the source of the 7d/30d sector shares (28 calls). |
 | `GET /onchain/networks/solana/trending_pools` | Trending DEX pools on the Solana network (requires an API key; skipped cleanly without one). |
+| `GET /onchain/pools/megafilter?networks=solana` | **Pro/Analyst exclusive.** Top Solana pools by 24h volume (min. $100k) — the "where is on-chain attention actually trading" view. Only runs when `COINGECKO_PRO_API_KEY` is set. |
+
+With a Pro/Analyst key the script talks to the Pro host (`pro-api.coingecko.com`) with the `x-cg-pro-api-key` header; without one it falls back to the public Demo host. Keys are read from environment variables only and are never written to any file or committed — see `.env.example` for the placeholder format.
 
 Sector share = sector market cap ÷ total tracked market cap, computed at "now", ~7 days ago, and ~30 days ago from the daily history. The weekly note is generated from those computed values with fixed templates — no LLM, no invented numbers.
 
