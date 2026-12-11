@@ -1,0 +1,1 @@
+{"description":"Which Solana sectors are gaining or losing market-cap share, week on week — from real CoinGecko data.","license":"MIT","name":"solana-narrative-rotation-tracker","scripts":{"fetch":"node scripts/fetch-data.mjs","serve":"python3 -m http.server 8080 --directory docs"},"type":"module","version":"1.0.0"}

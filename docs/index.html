@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Solana Narrative Rotation Tracker</title>
+<meta name="description" content="Which Solana sectors are gaining or losing market-cap share, week on week — from real CoinGecko data.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <div class="brand">
+      <span class="logo">◎</span>
+      <div>
+        <h1>Solana Narrative Rotation Tracker</h1>
+        <p class="sub">Which Solana sectors are gaining mindshare — measured by market-cap share, not hype.</p>
+      </div>
+    </div>
+    <div class="meta">
+      <span id="updated">Loading…</span>
+      <span class="attr">Data by <a href="https://www.coingecko.com/" target="_blank" rel="noopener">CoinGecko</a></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="kpis" class="kpis"></section>
+
+  <section class="card">
+    <h2>Sector share of tracked Solana market cap</h2>
+    <p class="hint">Rotation = change in share (percentage points). A sector can gain share in a down week if it falls less than the rest. Stablecoins and wrapped/bridged assets are excluded by design.</p>
+    <div class="table-wrap">
+      <table id="sector-table">
+        <thead>
+          <tr>
+            <th>Sector</th><th class="num">Market cap</th><th class="num">Share now</th>
+            <th class="num">Share 7d ago</th><th class="num">Share 30d ago</th>
+            <th class="num">Δ share 7d (pp)</th><th class="num">Δ share 30d (pp)</th>
+            <th class="num">7d change</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div id="share-bars" class="bars"></div>
+    <h3 class="subhead">Sector share excluding SOL — where the rotation actually happens</h3>
+    <p class="hint">SOL is ~90% of tracked market cap, so the table above is dominated by it. This view recomputes each sector's share of the <em>non-SOL</em> tracked market cap.</p>
+    <div id="share-bars-exsol" class="bars"></div>
+  </section>
+
+  <section class="grid2">
+    <div class="card">
+      <h2>Top gainers — 7d</h2>
+      <ul id="gainers" class="movers"></ul>
+    </div>
+    <div class="card">
+      <h2>Top losers — 7d</h2>
+      <ul id="losers" class="movers"></ul>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2 id="note-title">Weekly rotation note</h2>
+    <div id="note" class="note"></div>
+  </section>
+
+  <section class="card">
+    <h2>Trending Solana pools <span class="tag">on-chain</span></h2>
+    <p class="hint">Live DEX pool trends on Solana from CoinGecko's on-chain API (GeckoTerminal). This section only appears when the data script runs with a CoinGecko API key — the endpoint is not available on the keyless free tier.</p>
+    <div id="pools"></div>
+  </section>
+
+  <section class="card">
+    <h2>All tracked coins</h2>
+    <p class="hint"><span id="coin-count"></span> Solana-native assets across 7 sectors. Prices and market caps from CoinGecko.</p>
+    <div class="table-wrap">
+      <table id="coin-table">
+        <thead>
+          <tr><th>Coin</th><th>Sector</th><th class="num">Price</th><th class="num">Market cap</th>
+          <th class="num">24h</th><th class="num">7d</th><th class="num">30d</th><th class="num">Volume 24h</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card method">
+    <h2>How it works</h2>
+    <ul>
+      <li><strong>Source:</strong> CoinGecko API — <code>/coins/markets</code> for the live snapshot and <code>/coins/{id}/market_chart</code> (30d, daily) for history. No prices or market caps are invented anywhere on this page.</li>
+      <li><strong>Universe:</strong> 28 curated Solana-native coins in 7 sectors. The CoinGecko "solana-ecosystem" category is dominated by stablecoins and wrapped assets, so we track a hand-picked list instead — see <code>scripts/config.mjs</code> in the repo.</li>
+      <li><strong>Rotation:</strong> each sector's share of total tracked market cap, now vs 7 and 30 days ago, from real daily market-cap history.</li>
+      <li><strong>Trending pools:</strong> CoinGecko on-chain API (<code>/onchain/networks/solana/trending_pools</code>). Requires an API key; the free Demo API key works if your plan allows the endpoint.</li>
+      <li><strong>Refresh:</strong> data is fetched by <code>scripts/fetch-data.mjs</code> and committed as <code>docs/data/data.json</code>. Re-run the script to refresh.</li>
+    </ul>
+    <p class="attr">Data by <a href="https://www.coingecko.com/" target="_blank" rel="noopener">CoinGecko</a> · Built for the Superteam Earn "Long Tail: Analytics, Data &amp; Media with CoinGecko Data" track.</p>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <span>Solana Narrative Rotation Tracker — open source, data by CoinGecko.</span>
+  <a href="https://github.com/tehojah89/solana-narrative-rotation-tracker" target="_blank" rel="noopener">GitHub ↗</a>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
